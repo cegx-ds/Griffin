@@ -18,7 +18,7 @@ griffin_scripts_dir: ../../scripts
 #############################################
 tmp_dir: tmp #where your temporary outputs will go (may be large)
 
-reference_genome: ../../Ref/hg38.fa
+reference_genome: /scratch/reference/GRCh38Decoy.fa #reference genome for alignment, with index files in same folder as .fa file
 mappability_bw: ../../Ref/k100.Umap.MultiTrackMappability.bw
 
 chrom_sizes_path: ../../Ref/hg38.standard.chrom.sizes

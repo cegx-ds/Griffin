@@ -19,7 +19,7 @@ snakemake -s griffin_GC_and_mappability_correction.snakefile --latency-wait 60 -
 configfile: "config/config.yaml"
 configfile: "config/cluster_slurm.yaml"
 
-griffin_scripts_dir = config["griffin_scripts_dir"] + "/5_Griffin_LR"
+griffin_scripts_dir = "../../scripts/Griffin_ITSFASTR"
 
 
 

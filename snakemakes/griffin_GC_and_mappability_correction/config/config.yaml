@@ -11,7 +11,7 @@ griffin_scripts_dir: ../../scripts
 #################
 # #SELECT CORRECT REFERENCE GENOME
 # #reference genome for alignment, with index files in same folder as .fa file
-reference_genome: ../../Ref/hg38.fa
+reference_genome: /scratch/reference/GRCh38Decoy.fa
 
 #chrom sizes for the selected reference genome
 chrom_sizes: ../../Ref/hg38.standard.chrom.sizes 
