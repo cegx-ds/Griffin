@@ -197,7 +197,7 @@ for i,GC_dict in enumerate(GC_dict_list):
         current = current.rename(columns={'index':'num_GC',0:'number_of_fragments'})
         current['length']=length
         current = current[['length','num_GC','number_of_fragments']]
-        GC_df = GC_df.append(current, ignore_index=True)
+        GC_df = pd.concat([GC_df, current], ignore_index=True)
     GC_df = GC_df.set_index(['length','num_GC'])
     all_GC_df[i] = GC_df['number_of_fragments']
     del(GC_df,GC_dict)

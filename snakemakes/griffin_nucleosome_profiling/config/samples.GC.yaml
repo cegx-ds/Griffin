@@ -1,8 +1,130 @@
 samples:
-  sample_name_1:
-    bam: /path/to/sample1.bam
-    GC_bias: /path/to/sample1.GC_bias.txt
-  sample_name_2:
-    bam: /path/to/sample2.bam
-    GC_bias: /path/to/sample2.GC_bias.txt
- 
+  CEG1407-SY01-D894-005_sub:
+    bam: ../../data/CEG1407-SY01-D894-005_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1407-SY01-D894-005_sub.GC_bias.txt
+  CEG1407-SY01-D894-006_sub:
+    bam: ../../data/CEG1407-SY01-D894-006_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1407-SY01-D894-006_sub.GC_bias.txt
+  CEG1407-SY01-D894-007_sub:
+    bam: ../../data/CEG1407-SY01-D894-007_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1407-SY01-D894-007_sub.GC_bias.txt
+  CEG1407-SY01-D894-008_sub:
+    bam: ../../data/CEG1407-SY01-D894-008_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1407-SY01-D894-008_sub.GC_bias.txt
+  CEG1437-SY01-D978-018_sub:
+    bam: ../../data/CEG1437-SY01-D978-018_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1437-SY01-D978-018_sub.GC_bias.txt
+  CEG1437-SY01-D978-023_sub:
+    bam: ../../data/CEG1437-SY01-D978-023_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1437-SY01-D978-023_sub.GC_bias.txt
+  CEG1437-SY01-D978-024_sub:
+    bam: ../../data/CEG1437-SY01-D978-024_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1437-SY01-D978-024_sub.GC_bias.txt
+  CEG1451-SY01-D977-016_sub:
+    bam: ../../data/CEG1451-SY01-D977-016_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1451-SY01-D977-016_sub.GC_bias.txt
+  CEG1451-SY01-D977-019_sub:
+    bam: ../../data/CEG1451-SY01-D977-019_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1451-SY01-D977-019_sub.GC_bias.txt
+  CEG1451-SY01-D977-022_sub:
+    bam: ../../data/CEG1451-SY01-D977-022_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1451-SY01-D977-022_sub.GC_bias.txt
+  CEG1451-SY01-D977-023_sub:
+    bam: ../../data/CEG1451-SY01-D977-023_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1451-SY01-D977-023_sub.GC_bias.txt
+  CEG1451-SY01-D977-024_sub:
+    bam: ../../data/CEG1451-SY01-D977-024_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1451-SY01-D977-024_sub.GC_bias.txt
+  CEG1457-SY01-D977-015_sub:
+    bam: ../../data/CEG1457-SY01-D977-015_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1457-SY01-D977-015_sub.GC_bias.txt
+  CEG1457-SY01-D977-018_sub:
+    bam: ../../data/CEG1457-SY01-D977-018_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1457-SY01-D977-018_sub.GC_bias.txt
+  CEG1457-SY01-D977-021_sub:
+    bam: ../../data/CEG1457-SY01-D977-021_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1457-SY01-D977-021_sub.GC_bias.txt
+  CEG1461-SY01-D978-014_sub:
+    bam: ../../data/CEG1461-SY01-D978-014_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1461-SY01-D978-014_sub.GC_bias.txt
+  CEG1461-SY01-D978-015_sub:
+    bam: ../../data/CEG1461-SY01-D978-015_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1461-SY01-D978-015_sub.GC_bias.txt
+  CEG1461-SY01-D978-017_sub:
+    bam: ../../data/CEG1461-SY01-D978-017_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1461-SY01-D978-017_sub.GC_bias.txt
+  CEG1469-SY01-D978-019_sub:
+    bam: ../../data/CEG1469-SY01-D978-019_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1469-SY01-D978-019_sub.GC_bias.txt
+  CEG1471-SY01-D977-017_sub:
+    bam: ../../data/CEG1471-SY01-D977-017_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1471-SY01-D977-017_sub.GC_bias.txt
+  CEG1471-SY01-D977-020_sub:
+    bam: ../../data/CEG1471-SY01-D977-020_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1471-SY01-D977-020_sub.GC_bias.txt
+  CEG1553-EL01-D1278-002_sub:
+    bam: ../../data/CEG1553-EL01-D1278-002_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1553-EL01-D1278-002_sub.GC_bias.txt
+  CEG1554-EL01-D1278-010_sub:
+    bam: ../../data/CEG1554-EL01-D1278-010_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1554-EL01-D1278-010_sub.GC_bias.txt
+  CEG1554-EL01-D1278-011_sub:
+    bam: ../../data/CEG1554-EL01-D1278-011_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1554-EL01-D1278-011_sub.GC_bias.txt
+  CEG1566-AM01-D1302-002_sub:
+    bam: ../../data/CEG1566-AM01-D1302-002_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1566-AM01-D1302-002_sub.GC_bias.txt
+  CEG1578-AM01-D1302-009_sub:
+    bam: ../../data/CEG1578-AM01-D1302-009_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1578-AM01-D1302-009_sub.GC_bias.txt
+  CEG1578-AM01-D1302-010_sub:
+    bam: ../../data/CEG1578-AM01-D1302-010_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1578-AM01-D1302-010_sub.GC_bias.txt
+  CEG1578-AM01-D1302-011_sub:
+    bam: ../../data/CEG1578-AM01-D1302-011_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1578-AM01-D1302-011_sub.GC_bias.txt
+  CEG1578-AM01-D1302-015_sub:
+    bam: ../../data/CEG1578-AM01-D1302-015_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1578-AM01-D1302-015_sub.GC_bias.txt
+  CEG1578-AM01-D1302-016_sub:
+    bam: ../../data/CEG1578-AM01-D1302-016_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1578-AM01-D1302-016_sub.GC_bias.txt
+  CEG1966-AM01-D2512-001_sub:
+    bam: ../../data/CEG1966-AM01-D2512-001_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-001_sub.GC_bias.txt
+  CEG1966-AM01-D2512-002_sub:
+    bam: ../../data/CEG1966-AM01-D2512-002_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-002_sub.GC_bias.txt
+  CEG1966-AM01-D2512-004_sub:
+    bam: ../../data/CEG1966-AM01-D2512-004_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-004_sub.GC_bias.txt
+  CEG1966-AM01-D2512-005_sub:
+    bam: ../../data/CEG1966-AM01-D2512-005_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-005_sub.GC_bias.txt
+  CEG1966-AM01-D2512-007_sub:
+    bam: ../../data/CEG1966-AM01-D2512-007_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-007_sub.GC_bias.txt
+  CEG1966-AM01-D2512-008_sub:
+    bam: ../../data/CEG1966-AM01-D2512-008_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1966-AM01-D2512-008_sub.GC_bias.txt
+  CEG1984-AM01-D2512-003_sub:
+    bam: ../../data/CEG1984-AM01-D2512-003_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-003_sub.GC_bias.txt
+  CEG1984-AM01-D2512-006_sub:
+    bam: ../../data/CEG1984-AM01-D2512-006_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-006_sub.GC_bias.txt
+  CEG1984-AM01-D2512-010_sub:
+    bam: ../../data/CEG1984-AM01-D2512-010_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-010_sub.GC_bias.txt
+  CEG1984-AM01-D2512-011_sub:
+    bam: ../../data/CEG1984-AM01-D2512-011_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-011_sub.GC_bias.txt
+  CEG1984-AM01-D2512-012_sub:
+    bam: ../../data/CEG1984-AM01-D2512-012_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-012_sub.GC_bias.txt
+  CEG1984-AM01-D2512-013_sub:
+    bam: ../../data/CEG1984-AM01-D2512-013_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-013_sub.GC_bias.txt
+  CEG1984-AM01-D2512-014_sub:
+    bam: ../../data/CEG1984-AM01-D2512-014_sub.bam
+    GC_bias: /scratch/pipelines/Griffin/snakemakes/griffin_GC_and_mappability_correction/results/GC_bias/CEG1984-AM01-D2512-014_sub.GC_bias.txt

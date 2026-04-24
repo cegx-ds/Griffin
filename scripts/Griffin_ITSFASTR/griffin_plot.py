@@ -93,13 +93,14 @@ if mappability_correction.lower() == 'true':
 for sample in samples:
     print(sample)
     for key in results_dict.keys():
-        current_file = in_dir+'/'+sample+'/'+sample+'.'+key+'.coverage.tsv'
+        current_file = in_dir + '/' + sample + '/' + sample + '.' + key + '.coverage.tsv'
         current = pd.read_csv(current_file, sep='\t')
-        if individual.lower()=='true':
+        if individual.lower() == 'true':
             current = current.groupby('site_name')[str_save_columns].mean()
-            current = current.reset_index() #retain site_name
+            current = current.reset_index()
             current['sample'] = sample
-        results_dict[key] = results_dict[key].append(current, ignore_index=True)
+        results_dict[key] = pd.concat([results_dict[key], current], ignore_index=True)
+
 
 site_names = results_dict['uncorrected']['site_name'].unique()
 

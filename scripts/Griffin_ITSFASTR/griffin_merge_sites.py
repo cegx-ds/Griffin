@@ -474,7 +474,19 @@ def normalize_and_smooth(results,site_name,name):
             savgol_window=savgol_window+1
         savgol_window=int(savgol_window)
 
-        results[norm_columns] = savgol_filter(results[norm_columns], savgol_window, 3)
+        try:
+            results[norm_columns] = savgol_filter(results[norm_columns], savgol_window, 3)
+        except ValueError as e:
+            nan_count = np.isnan(results[norm_columns].values).sum()
+            inf_count = np.isinf(results[norm_columns].values).sum()
+            total = results[norm_columns].values.size
+            msg = (
+                f"savgol_filter failed for site='{site_name}', key='{name}'. "
+                f"Data shape: {results[norm_columns].shape}, "
+                f"NaN: {nan_count}/{total}, "
+                f"Inf: {inf_count}/{total}"
+            )
+            raise ValueError(msg) from e
     
     #normalize the average site to 1
     print(site_name,name,'correcting for read depth')
@@ -619,13 +631,11 @@ sys.stdout.flush()
 
 # In[ ]:
 
-
 for key in results_dict_template.keys():
-    current_results = pd.DataFrame()
-    for i in range(len(results)):
-        current_results = current_results.append(results[i][key]['coverage'])
-    current_out_path = results_sample_dir+'/'+sample_name+'.'+key+'.coverage.tsv'
-    current_results.to_csv(current_out_path,sep='\t', index = False, float_format='%.5f')
+    dfs = [results[i][key]['coverage'] for i in range(len(results))]
+    current_results = pd.concat(dfs, ignore_index=True)
+    current_out_path = results_sample_dir + '/' + sample_name + '.' + key + '.coverage.tsv'
+    current_results.to_csv(current_out_path, sep='\t', index=False, float_format='%.5f')
 
 
 # In[ ]:

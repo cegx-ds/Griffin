@@ -19,7 +19,7 @@ configfile: "config/config.yaml"
 configfile: "config/cluster_slurm.yaml" 
 
 if config["run_type"] == "duet":
-	griffin_scripts_dir = config["griffin_scripts_dir"] + "/5_Griffin_LR_duet"
+	griffin_scripts_dir = config["griffin_scripts_dir"] + "/Griffin_ITSFASTR"
 elif config["run_type"] == "illumina":
 	griffin_scripts_dir = config["griffin_scripts_dir"] + "/Griffin"
 else:
@@ -226,4 +226,4 @@ rule generate_plots:
 		--step {params.step} \
 		--individual {params.individual} \
 		--out_dir {params.results_dir}; \
-		find {params.tmp_dir} -type d -empty -delete'
+		find {params.tmp_dir} -type d -empty -delete || true'

@@ -294,7 +294,7 @@ all_sites = pd.DataFrame()
 for site_name in sites.keys():
     site_file = sites[site_name]
     current_sites = griffin_functions.import_and_filter_sites(site_name,site_file,strand_column,chrom_column,position_column,chroms,ascending,sort_by,number_of_sites)
-    all_sites = all_sites.append(current_sites, ignore_index=True).copy()
+    all_sites = pd.concat([all_sites, current_sites], ignore_index=True).copy()
     sys.stdout.flush()
 
 

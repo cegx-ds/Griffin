@@ -102,7 +102,7 @@ dependencies:
   - pysam=0.23.3=py313haee4d61_0
   - pysocks=1.7.1=pyha55dd90_7
   - pytest=8.4.2=pyhd8ed1ab_0
-  - python=3.13.9=hc97d973_101_cp313
+  - python=3.12
   - python-dateutil=2.9.0.post0=pyhe01879c_2
   - python-fastjsonschema=2.21.2=pyhe01879c_0
   - python-tzdata=2025.2=pyhd8ed1ab_0
@@ -153,4 +153,6 @@ dependencies:
   - zlib=1.3.1=hb9d3cd8_2
   - zstandard=0.25.0=py313h54dd161_0
   - zstd=1.5.7=hb8e6e7a_2
+  - matplotlib
+  - pybedtools
 prefix: /home/cilliannolan/miniconda3/envs/snakemake_itsfastr
